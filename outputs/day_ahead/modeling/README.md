@@ -10,6 +10,8 @@ The table uses equal-weight annual means for 2022–2024. All three models score
 
 Ridge and LightGBM are fresh fits on the panel rebuilt by notebook 05. The reference used a separately materialized panel. Reservoir sample fingerprints differ across rebuilds, so report the measured differences in [reference comparison](reference_comparison.csv).
 
+A clean clone was checked with Python 3.15 and the pinned dependencies. All nine notebooks and four annual forecasting folds ran. The baseline matched exactly, and all test stock-days and labels matched. The clone returned development log RMSE of 0.48811 for Ridge and 0.46366 for LightGBM. Seeded reservoir samples can differ when a rebuilt panel has a different physical row order.
+
 ## Largest realized auctions
 
 This diagnostic selects stock-days at or above each test year's 90th percentile of realized auction shares. Quoted errors are development-year means. Signed volume bias is forecast shares divided by actual shares minus one.
