@@ -1,0 +1,6 @@
+recommended_role,features,median_absolute_within,median_baseline_mae_range
+context_control_or_interaction,17,0.013172698490240602,0.029090251026898828
+direct_predictor_candidate,5,0.056821263294053764,0.09428550102747557
+predictor_and_segmentation_candidate,69,0.24013003955967854,0.12405950092794082
+retain_with_caution,4,0.07631735900190592,0.0919099991599247
+segmentation_candidate,4,0.026471275194055927,0.05893624131167868

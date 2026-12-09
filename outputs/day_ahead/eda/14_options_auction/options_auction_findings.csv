@@ -1,0 +1,15 @@
+finding,value
+Joint table rows,"3,488,919"
+Median join rate 2015-2024 (%),100.0
+Median has-options rate 2015-2024 (%),95.37
+Options pairs with |rho| > 0.9,6
+Optionable share of eligible stock-days (%),95.47
+"Auction lift, busiest expiry type vs none (x)",6.569
+Anticipation spread on non-expiry days (D10-D1),0.0087
+Dose-response spread (D10-D1),0.4973
+Spread within expiry days (Q5-Q1),0.0579
+Mean expiry lift 2015-2019,0.2798
+Mean expiry lift 2021-2025,0.1696
+Strongest options signal,oi_exp_today_share (rho=0.108)
+Top-5 signals that flip sign across years,0
+Mean WAPE improvement from options (%),0.048

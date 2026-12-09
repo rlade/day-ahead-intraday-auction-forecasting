@@ -1,0 +1,6 @@
+finding,value
+Trading days in window,"2,261"
+FOMC events matched to a trading day,72
+"FOMC vs ordinary day, median gap",0.1369
+Permutation p-value,0.0
+FOMC gap excluding expiry and month-end days,0.1958

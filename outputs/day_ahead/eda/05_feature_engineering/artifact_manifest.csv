@@ -1,0 +1,6 @@
+artifact,path
+Enriched daily panel,outputs/day_ahead/eda/05_feature_engineering/enriched_daily_panel.parquet
+Approved feature catalog,outputs/day_ahead/eda/05_feature_engineering/approved_enriched_daily_features.csv
+Missingness audit,outputs/day_ahead/eda/05_feature_engineering/enriched_feature_missingness.csv
+Ratio quantiles,outputs/day_ahead/eda/05_feature_engineering/engineered_ratio_quantiles.csv
+High-correlation pairs,outputs/day_ahead/eda/05_feature_engineering/high_correlation_pairs.csv

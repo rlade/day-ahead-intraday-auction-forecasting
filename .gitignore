@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+.matplotlib/
+__pycache__/
+.ipynb_checkpoints/
+outputs/**/daily_covariate_panel.parquet
+outputs/**/enriched_daily_panel.parquet
+outputs/**/options_auction_panel.parquet
