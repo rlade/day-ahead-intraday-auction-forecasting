@@ -1,0 +1,692 @@
+{
+  "preprocessor": {
+    "continuous": {
+      "lag1_auction_volume": {
+        "log1p": true,
+        "lower": 5.236441962829949,
+        "upper": 15.025147464489407,
+        "median": 11.132952649623,
+        "scale": 1.702431938993114,
+        "missing_indicator": true
+      },
+      "lag2_auction_volume": {
+        "log1p": true,
+        "lower": 5.241747015059643,
+        "upper": 15.024809743335052,
+        "median": 11.133186581432945,
+        "scale": 1.7004356801784304,
+        "missing_indicator": true
+      },
+      "lag5_auction_volume": {
+        "log1p": true,
+        "lower": 5.272999558563747,
+        "upper": 15.03016251745121,
+        "median": 11.132104187774823,
+        "scale": 1.696720829806276,
+        "missing_indicator": true
+      },
+      "avg5_auction_volume": {
+        "log1p": true,
+        "lower": 5.408068230507156,
+        "upper": 14.916628725494617,
+        "median": 11.257700256691052,
+        "scale": 1.680919580091392,
+        "missing_indicator": true
+      },
+      "avg20_auction_volume": {
+        "log1p": true,
+        "lower": 5.635480597661375,
+        "upper": 14.825180258470908,
+        "median": 11.347060355013902,
+        "scale": 1.6303579609956433,
+        "missing_indicator": true
+      },
+      "avg60_auction_volume": {
+        "log1p": true,
+        "lower": 5.919825316600188,
+        "upper": 14.801084404679338,
+        "median": 11.398021219119315,
+        "scale": 1.5678086269022171,
+        "missing_indicator": true
+      },
+      "median20_auction_volume": {
+        "log1p": true,
+        "lower": 5.303304908059076,
+        "upper": 14.553659306446127,
+        "median": 11.049182198695307,
+        "scale": 1.6655284425755028,
+        "missing_indicator": true
+      },
+      "median60_auction_volume": {
+        "log1p": true,
+        "lower": 5.318119993844216,
+        "upper": 14.53371789791551,
+        "median": 11.026491595533171,
+        "scale": 1.6616984324390545,
+        "missing_indicator": true
+      },
+      "std20_auction_volume": {
+        "log1p": true,
+        "lower": 5.148676060583234,
+        "upper": 15.019874740302658,
+        "median": 10.909746026585198,
+        "scale": 1.7383282053857976,
+        "missing_indicator": true
+      },
+      "std60_auction_volume": {
+        "log1p": true,
+        "lower": 5.963766206140177,
+        "upper": 15.043748903388481,
+        "median": 11.403325861115878,
+        "scale": 1.5753409689747193,
+        "missing_indicator": true
+      },
+      "auction_cv20": {
+        "log1p": false,
+        "lower": 0.2115252079247254,
+        "upper": 3.6956051175625246,
+        "median": 0.6143921310503044,
+        "scale": 0.6149973310859185,
+        "missing_indicator": true
+      },
+      "auction_short_long_ratio": {
+        "log1p": false,
+        "lower": 0.11354231001360025,
+        "upper": 3.0965689370256144,
+        "median": 0.9374707097168824,
+        "scale": 0.44078573303171553,
+        "missing_indicator": true
+      },
+      "lag1_auction_share": {
+        "log1p": false,
+        "lower": 0.00169387505146268,
+        "upper": 0.49129968744815944,
+        "median": 0.1081033359002949,
+        "scale": 0.08029264058146467,
+        "missing_indicator": true
+      },
+      "avg20_auction_share": {
+        "log1p": false,
+        "lower": 0.0044982547115347375,
+        "upper": 0.25888297327988036,
+        "median": 0.12212477830758761,
+        "scale": 0.05260873872649799,
+        "missing_indicator": true
+      },
+      "std20_auction_share": {
+        "log1p": false,
+        "lower": 0.003921917776760697,
+        "upper": 0.1702350649564629,
+        "median": 0.05263080046345421,
+        "scale": 0.029907175054149256,
+        "missing_indicator": true
+      },
+      "lag1_auction_to_adv20": {
+        "log1p": false,
+        "lower": 0.0012437787181853784,
+        "upper": 1.221150900725557,
+        "median": 0.09396543899646198,
+        "scale": 0.13291381401379682,
+        "missing_indicator": true
+      },
+      "days_since_last_auction": {
+        "log1p": false,
+        "lower": 1.0,
+        "upper": 4.0,
+        "median": 1.0,
+        "scale": 0.8976222009531627,
+        "missing_indicator": true
+      },
+      "prior_auction_observations": {
+        "log1p": false,
+        "lower": 17.0,
+        "upper": 2505.0,
+        "median": 1632.0,
+        "scale": 661.0602045170772,
+        "missing_indicator": false
+      },
+      "trading_day_of_month": {
+        "log1p": false,
+        "lower": 1.0,
+        "upper": 22.0,
+        "median": 11.0,
+        "scale": 6.093878933229967,
+        "missing_indicator": false
+      },
+      "trading_days_to_month_end": {
+        "log1p": false,
+        "lower": 0.0,
+        "upper": 21.0,
+        "median": 10.0,
+        "scale": 6.0943262103362175,
+        "missing_indicator": false
+      },
+      "trading_days_to_quarter_end": {
+        "log1p": false,
+        "lower": 0.0,
+        "upper": 63.0,
+        "median": 31.0,
+        "scale": 18.1696444647501,
+        "missing_indicator": false
+      },
+      "trading_days_to_year_end": {
+        "log1p": false,
+        "lower": 1.0,
+        "upper": 250.0,
+        "median": 125.0,
+        "scale": 72.60997536571249,
+        "missing_indicator": false
+      },
+      "lag1_daily_volume": {
+        "log1p": true,
+        "lower": 8.295821816188358,
+        "upper": 17.434726648227592,
+        "median": 13.435290592696074,
+        "scale": 1.5799252624712645,
+        "missing_indicator": true
+      },
+      "avg5_daily_volume": {
+        "log1p": true,
+        "lower": 8.831588076031121,
+        "upper": 17.398678330341262,
+        "median": 13.492055528677493,
+        "scale": 1.5266801992432004,
+        "missing_indicator": true
+      },
+      "avg20_daily_volume": {
+        "log1p": true,
+        "lower": 9.064250420537034,
+        "upper": 17.390259145807633,
+        "median": 13.536556782852273,
+        "scale": 1.4930501689159168,
+        "missing_indicator": true
+      },
+      "avg60_daily_volume": {
+        "log1p": true,
+        "lower": 9.207715320872762,
+        "upper": 17.3695404573026,
+        "median": 13.564863349899515,
+        "scale": 1.4686418936857806,
+        "missing_indicator": true
+      },
+      "std20_daily_volume": {
+        "log1p": true,
+        "lower": 8.538580530678972,
+        "upper": 16.72773259299741,
+        "median": 12.685785922761152,
+        "scale": 1.4960281531951325,
+        "missing_indicator": true
+      },
+      "std60_daily_volume": {
+        "log1p": true,
+        "lower": 8.921112727320937,
+        "upper": 16.855710342049488,
+        "median": 12.955212877789258,
+        "scale": 1.4500752097685594,
+        "missing_indicator": true
+      },
+      "abnormal_volume_lag1": {
+        "log1p": false,
+        "lower": 0.16114403304467592,
+        "upper": 4.4587601920357764,
+        "median": 0.8883559114542391,
+        "scale": 0.5534482719888021,
+        "missing_indicator": true
+      },
+      "volume_short_long_ratio": {
+        "log1p": false,
+        "lower": 0.30446184391854475,
+        "upper": 2.429474163477532,
+        "median": 0.9583133075775976,
+        "scale": 0.31838255634058615,
+        "missing_indicator": true
+      },
+      "lag1_dollar_volume": {
+        "log1p": true,
+        "lower": 10.596259900354788,
+        "upper": 21.28556873103134,
+        "median": 17.16672199905061,
+        "scale": 2.0880814741422196,
+        "missing_indicator": true
+      },
+      "avg20_dollar_volume": {
+        "log1p": true,
+        "lower": 11.352996250720839,
+        "upper": 21.220328845791027,
+        "median": 17.257411495532793,
+        "scale": 1.9953330398951983,
+        "missing_indicator": true
+      },
+      "lag1_turnover": {
+        "log1p": false,
+        "lower": 0.00023080130640120385,
+        "upper": 0.1133627809459869,
+        "median": 0.00669135814036868,
+        "scale": 0.013111599710206952,
+        "missing_indicator": true
+      },
+      "avg20_turnover": {
+        "log1p": false,
+        "lower": 0.00048287108405091576,
+        "upper": 0.10175038838939662,
+        "median": 0.00732584468416686,
+        "scale": 0.011953537383371725,
+        "missing_indicator": true
+      },
+      "lag1_amihud": {
+        "log1p": true,
+        "lower": 0.0,
+        "upper": 0.4104154609548084,
+        "median": 0.00041776564257381806,
+        "scale": 0.042430605792867504,
+        "missing_indicator": true
+      },
+      "avg20_amihud": {
+        "log1p": true,
+        "lower": 6.441874264050744e-06,
+        "upper": 0.407004601065248,
+        "median": 0.0005992389093125143,
+        "scale": 0.044471531720998506,
+        "missing_indicator": true
+      },
+      "lag1_quoted_spread": {
+        "log1p": true,
+        "lower": 2.085014837067024e-05,
+        "upper": 0.02597548640326068,
+        "median": 0.0005070994023473384,
+        "scale": 0.0030525509839216146,
+        "missing_indicator": true
+      },
+      "lag1_hl_range": {
+        "log1p": false,
+        "lower": 0.0021344813566689545,
+        "upper": 0.20943878763708476,
+        "median": 0.029139433551198267,
+        "scale": 0.030112170231765656,
+        "missing_indicator": true
+      },
+      "ratio_lag1_med20": {
+        "log1p": false,
+        "lower": -1.304168390671904,
+        "upper": 2.86617599189905,
+        "median": 0.001910315658074187,
+        "scale": 0.5780441783801837,
+        "missing_indicator": true
+      },
+      "ratio_avg5_med20": {
+        "log1p": false,
+        "lower": -0.601426239134277,
+        "upper": 2.697219596058518,
+        "median": 0.10829940618178827,
+        "scale": 0.46308883607882995,
+        "missing_indicator": true
+      },
+      "ratio_lag1_med60": {
+        "log1p": false,
+        "lower": -1.408791751252087,
+        "upper": 2.9476729524589618,
+        "median": 0.011107241630334611,
+        "scale": 0.6075736714490968,
+        "missing_indicator": true
+      }
+    },
+    "boolean": {
+      "auction_spike_lag1": {
+        "missing_indicator": true
+      },
+      "is_monday": {
+        "missing_indicator": false
+      },
+      "is_friday": {
+        "missing_indicator": false
+      },
+      "is_first_trading_day_month": {
+        "missing_indicator": false
+      },
+      "is_last_trading_day_month": {
+        "missing_indicator": false
+      },
+      "is_last_3_trading_days_month": {
+        "missing_indicator": false
+      },
+      "is_last_5_trading_days_month": {
+        "missing_indicator": false
+      },
+      "is_last_trading_day_quarter": {
+        "missing_indicator": false
+      },
+      "is_last_3_trading_days_quarter": {
+        "missing_indicator": false
+      },
+      "is_last_5_trading_days_quarter": {
+        "missing_indicator": false
+      },
+      "is_last_trading_day_year": {
+        "missing_indicator": false
+      },
+      "monthly_options_expiry": {
+        "missing_indicator": false
+      },
+      "quarterly_options_expiry": {
+        "missing_indicator": false
+      },
+      "after_long_market_gap": {
+        "missing_indicator": false
+      },
+      "before_long_market_gap": {
+        "missing_indicator": false
+      },
+      "is_early_close": {
+        "missing_indicator": false
+      },
+      "early_close_month_end_window": {
+        "missing_indicator": false
+      },
+      "expiry_month_end_window": {
+        "missing_indicator": false
+      }
+    },
+    "categorical": {
+      "day_of_week": {
+        "levels": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "reference": "0",
+        "modeled_levels": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "month": {
+        "levels": [
+          "1",
+          "10",
+          "11",
+          "12",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "reference": "1",
+        "modeled_levels": [
+          "10",
+          "11",
+          "12",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      }
+    },
+    "output_names": [
+      "lag1_auction_volume",
+      "lag1_auction_volume__missing",
+      "lag2_auction_volume",
+      "lag2_auction_volume__missing",
+      "lag5_auction_volume",
+      "lag5_auction_volume__missing",
+      "avg5_auction_volume",
+      "avg5_auction_volume__missing",
+      "avg20_auction_volume",
+      "avg20_auction_volume__missing",
+      "avg60_auction_volume",
+      "avg60_auction_volume__missing",
+      "median20_auction_volume",
+      "median20_auction_volume__missing",
+      "median60_auction_volume",
+      "median60_auction_volume__missing",
+      "std20_auction_volume",
+      "std20_auction_volume__missing",
+      "std60_auction_volume",
+      "std60_auction_volume__missing",
+      "auction_cv20",
+      "auction_cv20__missing",
+      "auction_short_long_ratio",
+      "auction_short_long_ratio__missing",
+      "lag1_auction_share",
+      "lag1_auction_share__missing",
+      "avg20_auction_share",
+      "avg20_auction_share__missing",
+      "std20_auction_share",
+      "std20_auction_share__missing",
+      "lag1_auction_to_adv20",
+      "lag1_auction_to_adv20__missing",
+      "days_since_last_auction",
+      "days_since_last_auction__missing",
+      "prior_auction_observations",
+      "trading_day_of_month",
+      "trading_days_to_month_end",
+      "trading_days_to_quarter_end",
+      "trading_days_to_year_end",
+      "lag1_daily_volume",
+      "lag1_daily_volume__missing",
+      "avg5_daily_volume",
+      "avg5_daily_volume__missing",
+      "avg20_daily_volume",
+      "avg20_daily_volume__missing",
+      "avg60_daily_volume",
+      "avg60_daily_volume__missing",
+      "std20_daily_volume",
+      "std20_daily_volume__missing",
+      "std60_daily_volume",
+      "std60_daily_volume__missing",
+      "abnormal_volume_lag1",
+      "abnormal_volume_lag1__missing",
+      "volume_short_long_ratio",
+      "volume_short_long_ratio__missing",
+      "lag1_dollar_volume",
+      "lag1_dollar_volume__missing",
+      "avg20_dollar_volume",
+      "avg20_dollar_volume__missing",
+      "lag1_turnover",
+      "lag1_turnover__missing",
+      "avg20_turnover",
+      "avg20_turnover__missing",
+      "lag1_amihud",
+      "lag1_amihud__missing",
+      "avg20_amihud",
+      "avg20_amihud__missing",
+      "lag1_quoted_spread",
+      "lag1_quoted_spread__missing",
+      "lag1_hl_range",
+      "lag1_hl_range__missing",
+      "ratio_lag1_med20",
+      "ratio_lag1_med20__missing",
+      "ratio_avg5_med20",
+      "ratio_avg5_med20__missing",
+      "ratio_lag1_med60",
+      "ratio_lag1_med60__missing",
+      "auction_spike_lag1",
+      "auction_spike_lag1__missing",
+      "is_monday",
+      "is_friday",
+      "is_first_trading_day_month",
+      "is_last_trading_day_month",
+      "is_last_3_trading_days_month",
+      "is_last_5_trading_days_month",
+      "is_last_trading_day_quarter",
+      "is_last_3_trading_days_quarter",
+      "is_last_5_trading_days_quarter",
+      "is_last_trading_day_year",
+      "monthly_options_expiry",
+      "quarterly_options_expiry",
+      "after_long_market_gap",
+      "before_long_market_gap",
+      "is_early_close",
+      "early_close_month_end_window",
+      "expiry_month_end_window",
+      "day_of_week==1",
+      "day_of_week==2",
+      "day_of_week==3",
+      "day_of_week==4",
+      "day_of_week==OTHER",
+      "month==10",
+      "month==11",
+      "month==12",
+      "month==2",
+      "month==3",
+      "month==4",
+      "month==5",
+      "month==6",
+      "month==7",
+      "month==8",
+      "month==9",
+      "month==OTHER"
+    ],
+    "output_sources": [
+      "lag1_auction_volume",
+      "lag1_auction_volume",
+      "lag2_auction_volume",
+      "lag2_auction_volume",
+      "lag5_auction_volume",
+      "lag5_auction_volume",
+      "avg5_auction_volume",
+      "avg5_auction_volume",
+      "avg20_auction_volume",
+      "avg20_auction_volume",
+      "avg60_auction_volume",
+      "avg60_auction_volume",
+      "median20_auction_volume",
+      "median20_auction_volume",
+      "median60_auction_volume",
+      "median60_auction_volume",
+      "std20_auction_volume",
+      "std20_auction_volume",
+      "std60_auction_volume",
+      "std60_auction_volume",
+      "auction_cv20",
+      "auction_cv20",
+      "auction_short_long_ratio",
+      "auction_short_long_ratio",
+      "lag1_auction_share",
+      "lag1_auction_share",
+      "avg20_auction_share",
+      "avg20_auction_share",
+      "std20_auction_share",
+      "std20_auction_share",
+      "lag1_auction_to_adv20",
+      "lag1_auction_to_adv20",
+      "days_since_last_auction",
+      "days_since_last_auction",
+      "prior_auction_observations",
+      "trading_day_of_month",
+      "trading_days_to_month_end",
+      "trading_days_to_quarter_end",
+      "trading_days_to_year_end",
+      "lag1_daily_volume",
+      "lag1_daily_volume",
+      "avg5_daily_volume",
+      "avg5_daily_volume",
+      "avg20_daily_volume",
+      "avg20_daily_volume",
+      "avg60_daily_volume",
+      "avg60_daily_volume",
+      "std20_daily_volume",
+      "std20_daily_volume",
+      "std60_daily_volume",
+      "std60_daily_volume",
+      "abnormal_volume_lag1",
+      "abnormal_volume_lag1",
+      "volume_short_long_ratio",
+      "volume_short_long_ratio",
+      "lag1_dollar_volume",
+      "lag1_dollar_volume",
+      "avg20_dollar_volume",
+      "avg20_dollar_volume",
+      "lag1_turnover",
+      "lag1_turnover",
+      "avg20_turnover",
+      "avg20_turnover",
+      "lag1_amihud",
+      "lag1_amihud",
+      "avg20_amihud",
+      "avg20_amihud",
+      "lag1_quoted_spread",
+      "lag1_quoted_spread",
+      "lag1_hl_range",
+      "lag1_hl_range",
+      "ratio_lag1_med20",
+      "ratio_lag1_med20",
+      "ratio_avg5_med20",
+      "ratio_avg5_med20",
+      "ratio_lag1_med60",
+      "ratio_lag1_med60",
+      "auction_spike_lag1",
+      "auction_spike_lag1",
+      "is_monday",
+      "is_friday",
+      "is_first_trading_day_month",
+      "is_last_trading_day_month",
+      "is_last_3_trading_days_month",
+      "is_last_5_trading_days_month",
+      "is_last_trading_day_quarter",
+      "is_last_3_trading_days_quarter",
+      "is_last_5_trading_days_quarter",
+      "is_last_trading_day_year",
+      "monthly_options_expiry",
+      "quarterly_options_expiry",
+      "after_long_market_gap",
+      "before_long_market_gap",
+      "is_early_close",
+      "early_close_month_end_window",
+      "expiry_month_end_window",
+      "day_of_week",
+      "day_of_week",
+      "day_of_week",
+      "day_of_week",
+      "day_of_week",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month",
+      "month"
+    ]
+  },
+  "choice": {
+    "test_year": 2025,
+    "candidate": "lgbm_61_ratios_large_tuned",
+    "config_id": 3,
+    "config": "{\"colsample_bytree\": 0.6, \"learning_rate\": 0.03, \"max_bin\": 127, \"min_child_samples\": 200, \"num_leaves\": 127, \"objective\": \"regression\", \"reg_alpha\": 0.1, \"reg_lambda\": 5.0, \"subsample\": 1.0, \"subsample_freq\": 1}",
+    "best_iteration": 519,
+    "validation_rmse_log": 0.43022745878772484
+  },
+  "fallback": 67479.0,
+  "clip_log": [
+    4.61512051684126,
+    15.855114272755172
+  ],
+  "tune_years": [
+    2019,
+    2023
+  ],
+  "validation_year": 2024,
+  "refit_years": [
+    2020,
+    2024
+  ],
+  "retuned": false,
+  "iterations": 519
+}

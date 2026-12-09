@@ -1,0 +1,11 @@
+{
+  "refit": {
+    "window_start": "2018",
+    "window_end_exclusive": "2023",
+    "seed": 20263241,
+    "rows": 1000000,
+    "first_date": "2018-01-02 00:00:00",
+    "last_date": "2022-12-30 00:00:00",
+    "ordered_key_hash": "f6a73622d1369da8a747ce71e82c8606017ad56defea93de35e2cbf0d52ff461"
+  }
+}

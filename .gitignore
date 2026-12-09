@@ -6,3 +6,6 @@ __pycache__/
 outputs/**/daily_covariate_panel.parquet
 outputs/**/enriched_daily_panel.parquet
 outputs/**/options_auction_panel.parquet
+
+.model-check/
+outputs/day_ahead/model_runs/

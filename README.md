@@ -30,3 +30,21 @@ done
 ```
 
 This portfolio is based on a team capstone. Ravij Lade contributed the options and FOMC studies. The data and feature audits document the shared research workflow.
+
+## Day-ahead modeling
+
+| Model | Forecast |
+| --- | --- |
+| Historical median | Prior 20-session median auction shares, with a historical training median fallback |
+| Ridge | Log-volume residual around the historical median using 58 inputs |
+| LightGBM | The same residual with 61 inputs, including three additional ratios of recent to trailing auction volume |
+
+The models use chronological annual folds. Ridge selects its penalty on the year before each test fold. LightGBM refits using the saved validation selections by default. It can repeat the validation grid with `--retune`. The comparison uses the same eligible stock-days for all three models. Development results average 2022–2024 equally. The previously inspected 2025 fold provides historical confirmation.
+
+After running notebook 05, run the following command from the repository root. LightGBM requires an OpenMP runtime on macOS.
+
+```bash
+python -m modeling.run --output outputs/day_ahead/model_runs/refit
+```
+
+The run saves annual forecasts, model parameters, validation records and matched-cohort metrics. The [saved modeling results](outputs/day_ahead/modeling/) include annual scores, deviations from the verified reference and a diagnostic for the largest 10% of realized auctions within each test year.

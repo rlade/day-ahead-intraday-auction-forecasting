@@ -1,0 +1,25 @@
+[evaluation]
+years = [2022, 2023, 2024, 2025]
+development_years = [2022, 2023, 2024]
+
+[historical_baselines]
+history_start = 2015
+sample_rows = 350000
+seed = 20261011
+
+[frozen_ridge_58]
+candidate = "rolling5_residual_auction_calendar_liquidity"
+history_years = 5
+sample_rows = [250000, 120000, 350000]
+seed = 20261012
+seed_window_offset = 8
+penalties = [0.0000001, 0.000001, 0.00001, 0.0001, 0.001, 0.01, 0.1]
+
+[tuned_lightgbm_61]
+candidate = "lgbm_61_ratios_large_tuned"
+history_years = 5
+sample_rows = [750000, 150000, 1000000]
+seed = 20261018
+jobs = 6
+max_rounds = 3000
+patience = 100

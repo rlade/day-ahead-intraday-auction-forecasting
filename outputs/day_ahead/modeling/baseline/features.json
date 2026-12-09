@@ -1,0 +1,11 @@
+{
+  "lag1_auction": "lag1_auction_volume",
+  "avg5_auction": "avg5_auction_volume",
+  "median20_auction": "median20_auction_volume",
+  "median60_auction": "median60_auction_volume",
+  "auction_participation_x_adv": [
+    "avg20_auction_share",
+    "avg20_daily_volume"
+  ],
+  "median20_fallback": "median20_auction_volume"
+}

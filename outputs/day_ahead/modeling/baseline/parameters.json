@@ -1,0 +1,42 @@
+{
+  "2022": {
+    "training_period": [
+      2015,
+      2021
+    ],
+    "validation_period": null,
+    "sample_rows": 350000,
+    "sample_seed": 20263033,
+    "median20_fallback": 42374.5
+  },
+  "2023": {
+    "training_period": [
+      2015,
+      2022
+    ],
+    "validation_period": null,
+    "sample_rows": 350000,
+    "sample_seed": 20263034,
+    "median20_fallback": 44705.5
+  },
+  "2024": {
+    "training_period": [
+      2015,
+      2023
+    ],
+    "validation_period": null,
+    "sample_rows": 350000,
+    "sample_seed": 20263035,
+    "median20_fallback": 47687.0
+  },
+  "2025": {
+    "training_period": [
+      2015,
+      2024
+    ],
+    "validation_period": null,
+    "sample_rows": 350000,
+    "sample_seed": 20263036,
+    "median20_fallback": 51061.5
+  }
+}

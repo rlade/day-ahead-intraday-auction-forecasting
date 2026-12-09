@@ -1,0 +1,29 @@
+{
+  "tune": {
+    "window_start": "2016",
+    "window_end_exclusive": "2021",
+    "seed": 20263042,
+    "rows": 250000,
+    "first_date": "2016-01-04 00:00:00",
+    "last_date": "2020-12-31 00:00:00",
+    "ordered_key_hash": "f70b700de074f8ee3036f3c3d19690f576ac231b6c5490ff0a90bf55462a99fe"
+  },
+  "validation": {
+    "window_start": "2021",
+    "window_end_exclusive": "2022",
+    "seed": 20263142,
+    "rows": 120000,
+    "first_date": "2021-01-04 00:00:00",
+    "last_date": "2021-12-31 00:00:00",
+    "ordered_key_hash": "fe08ddbb5120b30fa0aaf4dc369cd1c3e3ea90e9ce98d87f87a72982bc021576"
+  },
+  "refit": {
+    "window_start": "2017",
+    "window_end_exclusive": "2022",
+    "seed": 20263242,
+    "rows": 350000,
+    "first_date": "2017-01-03 00:00:00",
+    "last_date": "2021-12-31 00:00:00",
+    "ordered_key_hash": "f91de0e311f25d9e5c6dba9152777689cf16192bb0ddfd0ff85e0ed183d4e2b3"
+  }
+}
