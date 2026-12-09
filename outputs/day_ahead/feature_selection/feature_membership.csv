@@ -1,0 +1,103 @@
+feature,group,information_time,missing_rate,recommended_role,ridge_order,lightgbm_order
+lag1_auction_volume,Auction history,Through t-1,0.005560094427589179,predictor_and_segmentation_candidate,1,1
+lag2_auction_volume,Auction history,Through t-1,0.006284218356227251,predictor_and_segmentation_candidate,2,2
+lag5_auction_volume,Auction history,Through t-1,0.008227979588506719,predictor_and_segmentation_candidate,3,3
+avg5_auction_volume,Auction history,Through t-1,0.0016277071418794246,predictor_and_segmentation_candidate,4,4
+avg20_auction_volume,Auction history,Through t-1,0.0008527173650576199,predictor_and_segmentation_candidate,5,5
+avg60_auction_volume,Auction history,Through t-1,0.0006661140006532547,predictor_and_segmentation_candidate,6,6
+median20_auction_volume,Auction history,Through t-1,0.0008527173650576199,predictor_and_segmentation_candidate,7,7
+median60_auction_volume,Auction history,Through t-1,0.0006661140006532547,predictor_and_segmentation_candidate,8,8
+std20_auction_volume,Auction history,Through t-1,0.001762301605331884,predictor_and_segmentation_candidate,9,9
+std60_auction_volume,Auction history,Through t-1,0.0013585182149745056,predictor_and_segmentation_candidate,10,10
+auction_cv20,Auction history,Through t-1,0.001762301605331884,predictor_and_segmentation_candidate,11,11
+auction_short_long_ratio,Auction history,Through t-1,0.0016277071418794246,predictor_and_segmentation_candidate,12,12
+lag1_auction_share,Auction history,Through t-1,0.005624391145798952,predictor_and_segmentation_candidate,13,13
+avg20_auction_share,Auction history,Through t-1,0.0008678628142359221,predictor_and_segmentation_candidate,14,14
+std20_auction_share,Auction history,Through t-1,0.0017900206349600975,segmentation_candidate,15,15
+lag1_auction_to_adv20,Auction history,Through t-1,0.005560094427589179,predictor_and_segmentation_candidate,16,16
+auction_spike_lag1,Auction history,Through t-1,0.005560094427589179,segmentation_candidate,17,17
+days_since_last_auction,Auction history,Through t-1,0.0006141050997013488,segmentation_candidate,18,18
+prior_auction_observations,Auction history,Through t-1,0.0,predictor_and_segmentation_candidate,19,19
+lag1_daily_volume,Liquidity,Through t-1,0.00016917180968971547,predictor_and_segmentation_candidate,43,43
+avg5_daily_volume,Liquidity,Through t-1,0.00016888604649767204,predictor_and_segmentation_candidate,44,44
+avg20_daily_volume,Liquidity,Through t-1,0.00016888604649767204,predictor_and_segmentation_candidate,45,45
+avg60_daily_volume,Liquidity,Through t-1,0.00016888604649767204,predictor_and_segmentation_candidate,46,46
+std20_daily_volume,Liquidity,Through t-1,0.00034520193598847347,predictor_and_segmentation_candidate,47,47
+std60_daily_volume,Liquidity,Through t-1,0.00034520193598847347,predictor_and_segmentation_candidate,48,48
+abnormal_volume_lag1,Liquidity,Through t-1,0.0001700290992658458,predictor_and_segmentation_candidate,49,49
+volume_short_long_ratio,Liquidity,Through t-1,0.00016974333607380234,predictor_and_segmentation_candidate,50,50
+lag1_dollar_volume,Liquidity,Through t-1,0.00016917180968971547,predictor_and_segmentation_candidate,51,51
+avg20_dollar_volume,Liquidity,Through t-1,0.00016888604649767204,predictor_and_segmentation_candidate,52,52
+lag1_turnover,Liquidity,Through t-1,0.00016917180968971547,predictor_and_segmentation_candidate,53,53
+avg20_turnover,Liquidity,Through t-1,0.00016888604649767204,predictor_and_segmentation_candidate,54,54
+lag1_amihud,Liquidity,Through t-1,0.0007286961397107676,predictor_and_segmentation_candidate,55,55
+avg20_amihud,Liquidity,Through t-1,0.0003003371148376536,predictor_and_segmentation_candidate,56,56
+lag1_quoted_spread,Liquidity,Through t-1,0.0003689202809280788,predictor_and_segmentation_candidate,57,57
+lag1_hl_range,Liquidity,Through t-1,0.0005961020186026122,predictor_and_segmentation_candidate,58,58
+lag1_return,Returns and price,Through t-1,0.00030176593079787086,context_control_or_interaction,,
+lag1_abs_return,Returns and price,Through t-1,0.00030176593079787086,direct_predictor_candidate,,
+momentum5,Returns and price,Through t-1,0.0002991940620694799,context_control_or_interaction,,
+momentum20,Returns and price,Through t-1,0.0002991940620694799,context_control_or_interaction,,
+momentum60,Returns and price,Through t-1,0.0002991940620694799,context_control_or_interaction,,
+volatility5,Returns and price,Through t-1,0.0004760814779443682,predictor_and_segmentation_candidate,,
+volatility20,Returns and price,Through t-1,0.0004760814779443682,predictor_and_segmentation_candidate,,
+volatility60,Returns and price,Through t-1,0.0004760814779443682,predictor_and_segmentation_candidate,,
+max_abs_return20,Returns and price,Through t-1,0.0002991940620694799,predictor_and_segmentation_candidate,,
+lag1_price,Returns and price,Through t-1,0.0005961020186026122,predictor_and_segmentation_candidate,,
+lag1_overnight_gap,Returns and price,Through t-1,0.0010647536535538511,context_control_or_interaction,,
+lag1_market_cap,Size and history,Through t-1,0.00016917180968971547,predictor_and_segmentation_candidate,,
+lag1_shares_outstanding,Size and history,Through t-1,0.00016860028330562858,predictor_and_segmentation_candidate,,
+prior_stock_observations,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+data_age_days,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+size_percentile,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+liquidity_percentile,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+turnover_percentile,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+auction_intensity_percentile,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+size_decile,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+liquidity_decile,Size and history,Through t-1,0.0,predictor_and_segmentation_candidate,,
+lag1_market_return,Market state,Through t-1,0.0,context_control_or_interaction,,
+market_volatility20,Market state,Through t-1,0.0,predictor_and_segmentation_candidate,,
+lag1_market_volume,Market state,Through t-1,0.0,predictor_and_segmentation_candidate,,
+lag1_market_dollar_volume,Market state,Through t-1,0.0,predictor_and_segmentation_candidate,,
+market_abnormal_volume_lag1,Market state,Through t-1,0.0,direct_predictor_candidate,,
+lag1_market_dispersion,Market state,Through t-1,0.0,predictor_and_segmentation_candidate,,
+lag1_market_breadth,Market state,Through t-1,0.0,context_control_or_interaction,,
+lag1_market_hl_range,Market state,Through t-1,0.0,predictor_and_segmentation_candidate,,
+lag1_sector_return,Sector state,Through t-1,0.0,context_control_or_interaction,,
+sector_volatility20,Sector state,Through t-1,0.0,context_control_or_interaction,,
+lag1_sector_volume,Sector state,Through t-1,0.0,context_control_or_interaction,,
+lag1_sector_dollar_volume,Sector state,Through t-1,0.0,retain_with_caution,,
+lag1_sector_dispersion,Sector state,Through t-1,0.0,retain_with_caution,,
+lag1_sector_breadth,Sector state,Through t-1,0.0,context_control_or_interaction,,
+stock_minus_sector_return,Sector state,Through t-1,0.00030176593079787086,segmentation_candidate,,
+stock_share_sector_volume,Sector state,Through t-1,0.00016917180968971547,predictor_and_segmentation_candidate,,
+is_monday,Calendar,Known in advance,0.0,context_control_or_interaction,20,20
+is_friday,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,21,21
+day_of_week,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,22,22
+month,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,23,23
+trading_day_of_month,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,24,24
+trading_days_to_month_end,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,25,25
+is_first_trading_day_month,Calendar,Known in advance,0.0,context_control_or_interaction,26,26
+is_last_trading_day_month,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,27,27
+is_last_3_trading_days_month,Calendar,Known in advance,0.0,direct_predictor_candidate,28,28
+is_last_5_trading_days_month,Calendar,Known in advance,0.0,context_control_or_interaction,29,29
+trading_days_to_quarter_end,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,30,30
+is_last_trading_day_quarter,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,31,31
+is_last_3_trading_days_quarter,Calendar,Known in advance,0.0,direct_predictor_candidate,32,32
+is_last_5_trading_days_quarter,Calendar,Known in advance,0.0,direct_predictor_candidate,33,33
+trading_days_to_year_end,Calendar,Known in advance,0.0,context_control_or_interaction,34,34
+is_last_trading_day_year,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,35,35
+monthly_options_expiry,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,36,36
+quarterly_options_expiry,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,37,37
+after_long_market_gap,Calendar,Known in advance,0.0,context_control_or_interaction,38,38
+before_long_market_gap,Calendar,Known in advance,0.0,context_control_or_interaction,39,39
+is_early_close,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,40,40
+early_close_month_end_window,Calendar,Known in advance,0.0,predictor_and_segmentation_candidate,41,41
+expiry_month_end_window,Calendar,Known in advance,0.0,retain_with_caution,42,42
+ff12_code,Security and corporate actions,Point-in-time classification,0.0,predictor_and_segmentation_candidate,,
+lag1_dividend_flag,Security and corporate actions,Through t-1,0.00016860028330562858,predictor_and_segmentation_candidate,,
+lag1_distribution_flag,Security and corporate actions,Through t-1,0.00016860028330562858,predictor_and_segmentation_candidate,,
+lag1_price_adjustment_flag,Security and corporate actions,Through t-1,0.00016860028330562858,retain_with_caution,,
+ratio_lag1_med20,Auction-volume ratios,Through t-1,,,,59
+ratio_avg5_med20,Auction-volume ratios,Through t-1,,,,60
+ratio_lag1_med60,Auction-volume ratios,Through t-1,,,,61

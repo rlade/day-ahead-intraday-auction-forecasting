@@ -10,6 +10,7 @@ This review covers the data and exploratory analysis behind the day-ahead foreca
 | 04 | [Relationships between covariates and the target](notebooks/day_ahead/eda/04_covariate_target_relationships.ipynb) |
 | 05 | [Feature construction and enriched daily panel](notebooks/day_ahead/eda/05_feature_engineering_enriched_daily_panel.ipynb) |
 | 06 | [Feature validation and role audit](notebooks/day_ahead/eda/06_feature_validation_and_role_audit.ipynb) |
+| 07 | [Feature selection and fitted-model checks](notebooks/day_ahead/eda/07_feature_selection.ipynb) |
 | 14 | [Options activity and auction volume](notebooks/day_ahead/eda/14_options_and_auction_volume.ipynb) |
 | 15 | [FOMC decisions and auction volume](notebooks/day_ahead/eda/15_fomc_and_auction_volume.ipynb) |
 
