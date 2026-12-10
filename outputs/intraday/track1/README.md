@@ -14,3 +14,5 @@ A3 improved both metrics in each development year. C1 had the largest reduction 
 [Stock-day forecasts](track1_experiment_d_candidate_predictions.parquet) · [Error by auction size](track1_report_deciles.png) · [Errors by date](track1_report_daily_contributions.png) · [Absolute share error decomposition](track1_report_share_error_decomposition.png)
 
 [Annual metrics](annual_metrics.csv) · [Paired bootstrap intervals](paired_intervals.csv) · [Adoption criteria](adoption_gate.csv)
+
+All five notebooks were also rerun from a fresh clone. The annual metrics, development metrics, paired intervals and adoption criteria matched the saved results.

@@ -1,6 +1,13 @@
-# Day-Ahead Closing Auction Volume Forecasting
+# Day-Ahead and Intraday Closing Auction Volume Forecasting
 
-This review covers the data and exploratory analysis behind the day-ahead forecast of official closing auction shares. The work tests which signals are available before the session and how they relate to auction volume.
+Forecast official closing-auction shares before the trading session and update the estimate at 15:30 ET.
+
+| Workflow | Notebooks | Results |
+| --- | --- | --- |
+| [Day-Ahead Forecasting](#day-ahead-forecasting) | [EDA, feature engineering and selection](notebooks/day_ahead/eda/) | [Baseline, Ridge and LightGBM](outputs/day_ahead/modeling/) |
+| [Intraday Track 1](#intraday-track-1) | [Nonlinear 15:30 corrections](notebooks/intraday/track1/) | [Matched-cohort evaluation](outputs/intraday/track1/) |
+
+## Day-Ahead Forecasting
 
 | Step | Study |
 | --- | --- |
