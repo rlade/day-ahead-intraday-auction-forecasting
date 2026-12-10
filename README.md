@@ -1,10 +1,10 @@
 # Day-Ahead and Intraday Closing Auction Volume Forecasting
 
-When a portfolio needs to rebalance at the close, the trading desk has to decide how much of each order to send to the auction and how much to work earlier in the session. That decision depends partly on how many shares the desk expects the auction to trade.
+This project forecasts closing-auction volume for individual NYSE stocks. It produces a day-ahead forecast using information available at the prior close and updates it at 15:30 ET using trading activity observed during the session.
 
-Suppose a desk plans to send a 100,000-share market-on-close order. If the auction is expected to trade 2 million shares, the order represents 5% of expected auction volume. If the estimate drops to 1 million shares, expected participation doubles. The updated estimate gives the desk a reason to revisit the order size or work more of the trade before the close.
+### Execution use case
 
-This project forecasts closing-auction shares for each NYSE stock at two points. **The day-ahead forecast** uses information available by the prior close to support the initial execution plan. **The 15:30 ET update** incorporates observed trading activity so the desk can reassess expected participation before the auction.
+For a portfolio or index rebalance, an estimate of closing-auction volume helps an execution desk size market-on-close orders and decide how much of the trade to work earlier in the session. The day-ahead forecast provides an estimate of expected auction participation for the initial plan. The 15:30 update lets the desk reassess that plan as trading activity unfolds.
 
 | Workflow | Research and code | Results |
 | --- | --- | --- |
