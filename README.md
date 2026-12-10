@@ -1,8 +1,10 @@
 # Day-Ahead and Intraday Closing Auction Volume Forecasting
 
-How many shares will trade in a stock’s official NYSE closing auction, and how much can we improve that estimate by 15:30 ET?
+When a portfolio needs to rebalance at the close, the trading desk has to decide how much of each order to send to the auction and how much to work earlier in the session. That decision depends partly on how many shares the desk expects the auction to trade.
 
-The day-ahead model forecasts auction volume before the trading session using prior trading history and scheduled calendar events. The intraday model updates the estimate using trading activity observed through 15:30. Both stages predict stock-level auction shares and are evaluated on chronological test folds.
+Suppose a desk plans to send a 100,000-share market-on-close order. If the auction is expected to trade 2 million shares, the order represents 5% of expected auction volume. If the estimate drops to 1 million shares, expected participation doubles. The updated estimate gives the desk a reason to revisit the order size or work more of the trade before the close.
+
+This project forecasts closing-auction shares for each NYSE stock at two points. **The day-ahead forecast** uses information available by the prior close to support the initial execution plan. **The 15:30 ET update** incorporates observed trading activity so the desk can reassess expected participation before the auction.
 
 | Workflow | Research and code | Results |
 | --- | --- | --- |
