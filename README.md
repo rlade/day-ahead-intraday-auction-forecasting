@@ -49,3 +49,7 @@ python -m modeling.run --output outputs/day_ahead/model_runs/refit
 ```
 
 The run saves annual forecasts, model parameters, validation records and matched-cohort metrics. The [saved modeling results](outputs/day_ahead/modeling/) include annual scores, deviations from the verified reference and a diagnostic for the largest 10% of realized auctions within each test year.
+
+## Intraday Track 1
+
+Track 1 tests nonlinear updates to the day-ahead LightGBM estimate using information available at 15:30 ET. It compares nonlinear Ridge, LightGBM and their blend against the incumbent linear Ridge correction. See the [research notebooks and execution order](notebooks/intraday/track1/) and [matched-cohort results](outputs/intraday/track1/).

@@ -1,0 +1,5 @@
+,dev_rmse_gain,gain_ok,worst_year_change,annual_ok,wape_ok,interval_ok,passes_gate
+A0,0.0,False,0.0,True,True,False,False
+A3,0.0002753351804483106,False,-0.00015451745742944833,True,True,True,False
+B1,-0.0014976604846770325,False,0.0018260038681305324,True,False,False,False
+C1,0.0008873450013331952,False,-0.0003269485077241341,True,False,True,False
