@@ -37,8 +37,6 @@ for notebook in notebooks/day_ahead/eda/*.ipynb; do
 done
 ```
 
-This portfolio is based on a team capstone. Ravij Lade contributed the options and FOMC studies. The data and feature audits document the shared research workflow.
-
 ## Day-ahead modeling
 
 | Model | Forecast |
